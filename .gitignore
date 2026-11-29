@@ -1,0 +1,12 @@
+# Node
+node_modules/
+frontend/.next/
+
+# Rust
+target/
+
+# Secrets
+.env
+
+# OS
+.DS_Store
