@@ -118,23 +118,19 @@ CONTRACT_ADDRESS=<DIRECCION_DEL_CONTRATO_INTELIGENTE>
    cargo stylus deploy --wasm-file ./contract.wasm -e https://sepolia-rollup.arbitrum.io/rpc --cargo-stylus-version 0.5.3 --private-key 0x<TU_CLAVE_PRIVADA>
 ```
 8. Actualizar las direcciones del contrato en index.ts y page.tsx.
-9. Instalar las dependencias del frontend:
+9. Instalar las dependencias (raíz y frontend):
 
 ```bash
-   npm install wagmi @wagmi/core ethers
    npm install
-```
-10. Instalar las dependencias de Pinata:
-```bash
-   npm install ipfs-http-client @pinata/sdk
+   cd frontend && npm install && cd ..
 ```
 
-11. Ejecutar el frontend:
+10. Ejecutar el frontend:
 
 ```bash
     make frontend
 ```
-12. Abrir la web en el navegador: [http://localhost:3000/](http://localhost:3000/).
+11. Abrir la web en el navegador: [http://localhost:3000/](http://localhost:3000/).
 
 ---
 
